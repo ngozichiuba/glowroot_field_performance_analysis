@@ -208,4 +208,4 @@ GlowRoot Naturals logged 6,498 completed tasks across 1,506 field logs, with an 
 
 ## References
 
-- **Project workbook:** [glowroot-naturals-excel-dashboard.xlsx](glowroot-naturals-excel-dashboard.xlsx), which holds the data table, PivotTables and dashboard
+- **Project workbook:** [glowroot-naturals-excel-dashboard.xlsx](glowroot_naturals_excel_dashboard.xlsx), which holds the data table, PivotTables and dashboard
